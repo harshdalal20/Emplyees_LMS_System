@@ -1,0 +1,151 @@
+Employee ID,Location,Location Type,Job Type,Training Program,Assignment Type,Content Source,Content Vendor,Assignment Date,Due Date,Completion Date,Completion Status,Time to Completion (Days),Completion Rate,Expected Course Time (Minutes),Actual Course Time (Minutes),Assessment Score,Reassignment Count,Delivery Method,Training Engagement Score,Training Hours Logged,Cost per Learner,Manager ID,Training Feedback Rating
+E1000,Denver,Shop,IC,Harassment Prevention,Assigned by Registrar Desktop,OpenSesame,Traliant (Harassment Prevention),9/19/2024,10/4/2024,9/21/2024,Completed,2,0.88,30,35,88,0,Instructor-Led,6.8,2.94,265.2,M20,3.4
+E1001,Boise,Office,IC,Cyber Security,Assigned by Manager,OpenSesame,Ninjio (Cyber Security),10/6/2024,1/2/2025,11/2/2024,Completed,27,0.97,4,7.25,55,0,Online,5.37,8.6,382.6,M14,4.6
+E1002,Pasadena,Shop,Manager,Delegation,Assigned by Manager,OpenSesame,Udemy,10/17/2024,12/23/2024,12/23/2024,Completed,67,0.79,20,22,75,0,Instructor-Led,0.34,4.67,412.33,M26,4.2
+E1003,Reno,Office,IC,Cyber Security,Assigned by Self,ACCO,Ninjio (Cyber Security),12/4/2024,2/23/2025,,Overdue,,0,4,,,0,Instructor-Led,6.04,0,247.6,M33,
+E1004,Seattle,Field,Manager,Delegation,Assigned by Self,Ninjio,BizLibrary,12/5/2024,2/3/2025,,In Progress,,0,20,,,0,Online,6.82,0,295.33,M49,
+E1005,Reno,Office,Manager,Leadership Essentials,Assigned by Self,Ninjio,LinkedIn Learning,10/2/2024,12/10/2024,11/9/2024,Completed,38,0.87,40,45,65,0,Hybrid,3.1,7.53,415.47,M30,4
+E1006,Denver,Shop,Manager,Harassment Prevention,Assigned by Registrar Desktop,ACCO,Traliant (Harassment Prevention),3/3/2024,5/22/2024,4/28/2024,Completed,56,0.88,30,35,67,0,Online,5.72,2.75,256.34,M24,2
+E1007,Pasadena,Office,Manager,Delegation,Assigned by Manager,ACCO,Traliant (Harassment Prevention),12/26/2024,3/11/2025,2/21/2025,Completed,57,0.93,20,22,60,0,Instructor-Led,4.23,9.33,394.75,M47,1.7
+E1008,Pasadena,Shop,Manager,Smart Sheet Basics,Assigned by Manager,ACCO,ACCO BIM,9/30/2024,11/13/2024,,In Progress,,0,25,,,0,Instructor-Led,4.84,0,416.09,M30,
+E1009,Pasadena,Shop,IC,Safety Training,Assigned by Self,ACCO,Ally Safety (Safety),4/16/2024,7/3/2024,6/20/2024,Completed,65,0.9,45,50,70,0,Hybrid,7.55,6.55,208.69,M17,1.1
+E1010,Seattle,Office,IC,Customer Service,Assigned by Manager,OpenSesame,Jeff Havens (Safety),7/26/2024,9/2/2024,,In Progress,,0,35,,,0,Hybrid,3.54,0,342.5,M33,
+E1011,Seattle,Shop,Manager,Harassment Prevention,Assigned by Registrar Desktop,OpenSesame,Traliant (Harassment Prevention),7/17/2024,9/22/2024,9/20/2024,Completed,65,0.84,30,35,66,0,Online,0.62,9.96,472.6,M29,2.6
+E1012,Boise,Shop,Manager,Cyber Security,Prescriptive Rule,ACCO,Ninjio (Cyber Security),4/2/2024,6/17/2024,5/21/2024,Completed,49,0.82,4,7.25,60,0,Hybrid,7.97,8.61,52.26,M30,2.2
+E1013,San Leandro,Shop,Manager,Leadership Essentials,Assigned by Registrar Desktop,Ninjio,Ally Safety (Safety),3/6/2024,4/10/2024,3/30/2024,Completed,24,0.8,40,45,80,0,Online,7.03,5.13,214.44,M28,1
+E1014,Las Vegas,Office,Manager,Cyber Security,Assigned by Manager,OpenSesame,Ninjio (Cyber Security),10/31/2024,1/6/2025,11/27/2024,Completed,27,0.97,4,7.25,56,0,Online,8.06,8.96,162.26,M11,3.6
+E1015,Seattle,Shop,IC,Smart Sheet Basics,Assigned by Manager,ACCO,Ninjio (Cyber Security),1/13/2024,1/24/2024,,In Progress,,0,25,,,0,Online,2.83,0,140.22,M33,
+E1016,San Leandro,Office,IC,Customer Service,Assigned by Manager,ACCO,ACCO Training,8/5/2024,8/23/2024,8/20/2024,Completed,15,1,35,40,55,0,Instructor-Led,5.14,5.17,402.5,M34,5
+E1017,Denver,Office,Manager,Safety Training,Assigned by Registrar Desktop,ACCO,Ally Safety (Safety),8/1/2024,9/22/2024,,In Progress,,0,45,,,0,Instructor-Led,6.68,0,108.08,M5,
+E1018,Boise,Office,IC,Leadership Essentials,Assigned by Manager,OpenSesame,Skillsoft,7/28/2024,9/1/2024,8/15/2024,Completed,18,0.94,40,45,80,0,Hybrid,3.02,1.98,176.58,M28,2.3
+E1019,Seattle,Office,Manager,Smart Sheet Basics,Assigned by Self,Ninjio,Jeff Havens (Safety),11/21/2024,1/23/2025,12/13/2024,Completed,22,0.88,25,30,88,0,Instructor-Led,4.97,6.46,324.31,M47,4.1
+E1020,San Leandro,Office,IC,Harassment Prevention,Prescriptive Rule,OpenSesame,Traliant (Harassment Prevention),5/15/2024,6/22/2024,5/19/2024,Completed,4,0.94,30,35,59,0,Online,1.67,9.07,358.34,M26,2.8
+E1021,Las Vegas,Shop,Manager,Delegation,Assigned by Self,OpenSesame,Traliant (Harassment Prevention),11/20/2024,12/7/2024,12/2/2024,Completed,12,0.84,20,22,69,0,Hybrid,7.84,5.39,398.79,M7,3.9
+E1022,Pasadena,Office,Manager,Delegation,Assigned by Self,ACCO,Traliant (Harassment Prevention),2/27/2024,5/15/2024,3/30/2024,Completed,32,0.89,20,22,84,0,Instructor-Led,1.76,9.62,300.43,M49,4
+E1023,Reno,Shop,IC,Cyber Security,Assigned by Self,OpenSesame,Ninjio (Cyber Security),7/19/2024,10/5/2024,9/30/2024,Completed,73,0.98,4,7.25,66,0,Online,5.46,1.8,313.42,M8,2.3
+E1024,Boise,Office,IC,Leadership Essentials,Prescriptive Rule,ACCO,Ninjio (Cyber Security),8/12/2024,9/2/2024,8/29/2024,Completed,17,0.95,40,45,53,0,Online,0.19,8.07,349.06,M10,4.9
+E1025,Seattle,Field,Manager,Customer Service,Assigned by Registrar Desktop,Ninjio,Coursera,2/7/2024,3/3/2024,2/23/2024,Completed,16,0.84,35,40,71,0,Instructor-Led,3.77,2.71,266.3,M26,2.5
+E1026,Reno,Field,Manager,Delegation,Assigned by Self,ACCO,BizLibrary,11/12/2024,1/1/2025,,In Progress,,0,20,,,0,Online,9.6,0,144.87,M36,
+E1027,Las Vegas,Office,Manager,Harassment Prevention,Assigned by Self,ACCO,Traliant (Harassment Prevention),5/28/2024,8/21/2024,,Overdue,,0,30,,,1,Hybrid,1.35,0,358.12,M46,
+E1028,Reno,Field,Manager,Smart Sheet Basics,Assigned by Manager,OpenSesame,Jeff Havens (Safety),3/12/2024,4/11/2024,3/24/2024,Completed,12,0.71,25,30,62,0,Hybrid,2.1,9.72,77.29,M14,2.8
+E1029,Denver,Field,IC,Harassment Prevention,Prescriptive Rule,ACCO,Traliant (Harassment Prevention),8/27/2024,9/15/2024,,In Progress,,0,30,,,0,Instructor-Led,7.69,0,249.18,M24,
+E1030,Seattle,Field,IC,Safety Training,Assigned by Registrar Desktop,ACCO,Ally Safety (Safety),6/23/2024,9/5/2024,6/30/2024,Completed,7,0.99,45,50,75,0,Instructor-Led,8.83,8.37,183.68,M28,3.6
+E1031,Pasadena,Office,Manager,Safety Training,Assigned by Registrar Desktop,Ninjio,Ally Safety (Safety),5/28/2024,6/25/2024,,In Progress,,0,45,,,0,Instructor-Led,8.18,0,318.43,M45,
+E1032,Denver,Shop,IC,Leadership Essentials,Assigned by Registrar Desktop,ACCO,Ally Safety (Safety),5/24/2024,8/15/2024,7/26/2024,Completed,63,0.92,40,45,84,0,Hybrid,7.02,6.5,309.17,M44,3.9
+E1033,Denver,Office,Manager,Customer Service,Prescriptive Rule,ACCO,Traliant (Harassment Prevention),5/20/2024,7/26/2024,6/27/2024,Completed,38,0.98,35,40,85,0,Instructor-Led,6.48,9.29,419.37,M23,1.9
+E1034,Boise,Field,Manager,Technical Skills,Assigned by Registrar Desktop,Ninjio,Jeff Havens (Safety),4/17/2024,6/1/2024,5/24/2024,Completed,37,0.73,60,65,88,0,Hybrid,3.51,6.86,403.92,M4,4.1
+E1035,San Leandro,Office,IC,Customer Service,Prescriptive Rule,ACCO,BizLibrary,2/27/2024,3/21/2024,3/13/2024,Completed,15,0.73,35,40,81,0,Online,0.97,4.77,171.76,M29,2.8
+E1036,Boise,Office,Manager,Smart Sheet Basics,Assigned by Self,OpenSesame,Udemy,2/6/2024,3/9/2024,3/1/2024,Completed,24,0.92,25,30,92,0,Hybrid,0.14,1.39,121.73,M48,4.3
+E1037,Las Vegas,Shop,IC,Leadership Essentials,Assigned by Self,OpenSesame,Go1,4/27/2024,5/19/2024,5/3/2024,Completed,6,0.85,40,45,55,0,Hybrid,8.08,8.48,208.51,M40,1.4
+E1038,Seattle,Office,IC,Customer Service,Assigned by Manager,OpenSesame,LinkedIn Learning,5/5/2024,7/23/2024,7/1/2024,Completed,57,0.89,35,40,91,0,Instructor-Led,5.86,3.24,309.08,M10,3.7
+E1039,San Leandro,Office,Manager,Technical Skills,Assigned by Self,OpenSesame,Lynda.com,1/18/2024,2/18/2024,,Overdue,,0,60,,,2,Online,0.31,0,323.34,M50,
+E1040,Boise,Field,Manager,Smart Sheet Basics,Assigned by Self,ACCO,Go1,8/19/2024,10/20/2024,,Overdue,,0,25,,,2,Hybrid,5.8,0,417.94,M37,
+E1041,Boise,Office,IC,Safety Training,Assigned by Self,ACCO,Ally Safety (Safety),12/1/2024,2/1/2025,1/8/2025,Completed,38,0.78,45,50,81,0,Hybrid,5.82,6.83,441.27,M28,3.1
+E1042,San Leandro,Field,Manager,Customer Service,Assigned by Manager,ACCO,BizLibrary,12/13/2024,1/16/2025,,Overdue,,0,35,,,1,Instructor-Led,1.87,0,184.38,M43,
+E1043,Las Vegas,Shop,IC,Harassment Prevention,Assigned by Manager,OpenSesame,Traliant (Harassment Prevention),2/29/2024,5/8/2024,3/14/2024,Completed,14,0.77,30,35,86,0,Online,9.12,4.94,491.48,M42,2.5
+E1044,Las Vegas,Field,IC,Leadership Essentials,Assigned by Manager,OpenSesame,Udemy,10/20/2024,1/17/2025,12/16/2024,Completed,57,0.94,40,45,72,0,Hybrid,9.13,9.52,175.15,M29,2.1
+E1045,Las Vegas,Office,Manager,Cyber Security,Prescriptive Rule,Ninjio,Ninjio (Cyber Security),3/16/2024,4/6/2024,3/24/2024,Completed,8,0.73,4,7.25,90,0,Instructor-Led,4.88,3.13,85.23,M21,2.8
+E1046,Pasadena,Office,IC,Smart Sheet Basics,Assigned by Manager,ACCO,ACCO BIM,8/1/2024,9/17/2024,,In Progress,,0,25,,,0,Hybrid,0.63,0,414.92,M12,
+E1047,San Leandro,Office,IC,Customer Service,Assigned by Registrar Desktop,ACCO,Coursera,11/15/2024,1/26/2025,12/1/2024,Completed,16,0.99,35,40,83,0,Instructor-Led,5.72,6.21,494.89,M25,3.1
+E1048,Boise,Field,IC,Cyber Security,Assigned by Registrar Desktop,OpenSesame,Ninjio (Cyber Security),6/23/2024,8/12/2024,6/26/2024,Completed,3,0.97,4,7.25,62,0,Online,7.23,2.74,167.71,M10,2.3
+E1049,Reno,Shop,IC,Delegation,Assigned by Manager,Ninjio,Traliant (Harassment Prevention),7/27/2024,10/14/2024,9/11/2024,Completed,46,0.73,20,22,65,0,Hybrid,8.31,9.57,154.06,M32,4.8
+E1050,Las Vegas,Office,Manager,Delegation,Assigned by Self,Ninjio,LinkedIn Learning,2/17/2024,2/28/2024,2/25/2024,Completed,8,0.74,20,22,61,0,Online,2.8,5.29,315.01,M3,2.1
+E1051,San Leandro,Shop,IC,Leadership Essentials,Assigned by Self,ACCO,ACCO BIM,12/5/2024,2/7/2025,12/17/2024,Completed,12,0.8,40,45,81,0,Online,9.19,7.44,316.19,M44,1.4
+E1052,Pasadena,Field,Manager,Harassment Prevention,Assigned by Registrar Desktop,Ninjio,Traliant (Harassment Prevention),4/10/2024,5/1/2024,,In Progress,,0,30,,,0,Hybrid,2.93,0,425.78,M44,
+E1053,Pasadena,Office,Manager,Delegation,Assigned by Self,ACCO,Lynda.com,7/20/2024,8/24/2024,7/29/2024,Completed,9,0.97,20,22,51,0,Online,0.56,2.59,88.54,M4,3.5
+E1054,Denver,Shop,Manager,Technical Skills,Assigned by Registrar Desktop,ACCO,ACCO Training,8/14/2024,10/4/2024,9/2/2024,Completed,19,1,60,65,60,0,Hybrid,4.49,4.36,55.68,M45,5
+E1055,Pasadena,Shop,IC,Customer Service,Assigned by Self,ACCO,Ninjio (Cyber Security),10/13/2024,1/5/2025,11/21/2024,Completed,39,1,35,40,74,0,Instructor-Led,7.03,8.34,255.27,M50,2.6
+E1056,Boise,Shop,Manager,Harassment Prevention,Prescriptive Rule,Ninjio,Traliant (Harassment Prevention),7/2/2024,8/6/2024,8/1/2024,Completed,30,0.99,30,35,52,0,Instructor-Led,6.51,8.48,173.4,M1,4.6
+E1057,Pasadena,Shop,IC,Customer Service,Assigned by Self,OpenSesame,LinkedIn Learning,5/18/2024,7/17/2024,6/1/2024,Completed,14,0.85,35,40,64,0,Hybrid,2.55,7.79,65.59,M3,3.6
+E1058,Reno,Office,Manager,Safety Training,Assigned by Manager,Ninjio,Ally Safety (Safety),3/11/2024,4/2/2024,3/12/2024,Completed,1,0.85,45,50,72,0,Hybrid,0.39,5.36,421.91,M37,4.9
+E1059,Reno,Field,Manager,Delegation,Assigned by Self,ACCO,ACCO BIM,3/9/2024,5/28/2024,3/11/2024,Completed,2,0.94,20,22,74,0,Online,9.96,6.82,375.43,M6,3.9
+E1060,Reno,Field,Manager,Smart Sheet Basics,Assigned by Self,Ninjio,Go1,7/2/2024,8/27/2024,,In Progress,,0,25,,,0,Online,2.04,0,435.1,M35,
+E1061,Pasadena,Office,IC,Cyber Security,Assigned by Registrar Desktop,OpenSesame,Ninjio (Cyber Security),8/23/2024,8/31/2024,8/24/2024,Completed,1,0.97,4,7.25,94,0,Instructor-Led,7.44,9.66,251.6,M22,4.3
+E1062,Boise,Office,IC,Customer Service,Prescriptive Rule,ACCO,Skillsoft,7/4/2024,8/11/2024,7/28/2024,Completed,24,0.94,35,40,88,0,Online,7.31,8.46,303.09,M13,4.1
+E1063,Reno,Field,IC,Harassment Prevention,Prescriptive Rule,Ninjio,Traliant (Harassment Prevention),7/2/2024,7/19/2024,,In Progress,,0,30,,,0,Online,9.36,0,427.43,M35,
+E1064,Las Vegas,Office,Manager,Safety Training,Assigned by Registrar Desktop,Ninjio,Ally Safety (Safety),7/9/2024,8/18/2024,7/23/2024,Completed,14,0.76,45,50,99,0,Instructor-Led,6.59,5.72,352.19,M1,1.5
+E1065,Reno,Field,IC,Leadership Essentials,Assigned by Manager,ACCO,ACCO Training,10/19/2024,11/23/2024,,Completed,,1,40,,,0,Instructor-Led,1.56,0,428.18,M26,5
+E1066,Boise,Field,IC,Smart Sheet Basics,Assigned by Manager,ACCO,Traliant (Harassment Prevention),6/13/2024,7/31/2024,6/30/2024,Completed,17,0.99,25,30,88,0,Online,2.09,4.19,53.76,M50,3.5
+E1067,Pasadena,Office,Manager,Harassment Prevention,Assigned by Self,OpenSesame,Traliant (Harassment Prevention),5/27/2024,8/23/2024,7/4/2024,Completed,38,0.96,30,35,63,0,Hybrid,0.84,4.7,375.07,M43,3.9
+E1068,Las Vegas,Office,Manager,Delegation,Assigned by Manager,ACCO,ACCO Training,1/16/2024,2/5/2024,1/25/2024,Completed,9,1,20,22,77,0,Instructor-Led,7.99,8.25,443.41,M19,5
+E1069,Reno,Field,Manager,Delegation,Assigned by Manager,Ninjio,Skillsoft,2/3/2024,3/5/2024,2/19/2024,Completed,16,0.86,20,22,72,0,Online,5.47,6.85,76.87,M23,2.6
+E1070,Seattle,Field,Manager,Customer Service,Prescriptive Rule,OpenSesame,Infosec Institute,3/7/2024,4/13/2024,3/31/2024,Completed,24,0.95,35,40,91,0,Online,7.13,3.58,259.75,M24,3.9
+E1071,San Leandro,Shop,Manager,Technical Skills,Assigned by Self,Ninjio,BizLibrary,2/26/2024,5/21/2024,3/22/2024,Completed,25,0.75,60,65,95,0,Online,2.78,8.31,339.81,M39,2.7
+E1072,Seattle,Shop,IC,Harassment Prevention,Assigned by Manager,Ninjio,Traliant (Harassment Prevention),7/6/2024,9/26/2024,,In Progress,,0,30,,,0,Hybrid,5.77,0,324.92,M36,
+E1073,Seattle,Office,Manager,Smart Sheet Basics,Assigned by Manager,Ninjio,Traliant (Harassment Prevention),7/6/2024,8/8/2024,7/9/2024,Completed,3,0.8,25,30,96,0,Online,5.48,2.25,304.21,M21,4.4
+E1074,Seattle,Shop,IC,Leadership Essentials,Prescriptive Rule,ACCO,BizLibrary,2/28/2024,5/26/2024,4/8/2024,Completed,40,0.89,40,45,84,0,Instructor-Led,8.59,1.56,207.66,M14,4.1
+E1075,Seattle,Office,IC,Leadership Essentials,Assigned by Self,Ninjio,Lynda.com,11/18/2024,2/15/2025,1/12/2025,Completed,55,0.82,40,45,69,0,Instructor-Led,5.59,3.07,467.85,M28,4.9
+E1076,Boise,Office,IC,Leadership Essentials,Assigned by Manager,Ninjio,Ninjio (Cyber Security),6/3/2024,6/15/2024,6/3/2024,Completed,0,0.93,40,45,87,0,Instructor-Led,1.04,3.38,117.33,M49,4
+E1077,Seattle,Office,Manager,Delegation,Assigned by Manager,ACCO,ACCO BIM,6/28/2024,8/27/2024,,In Progress,,0,20,,,0,Instructor-Led,7.77,0,353.17,M41,
+E1078,Denver,Shop,IC,Cyber Security,Assigned by Self,OpenSesame,Ninjio (Cyber Security),3/4/2024,3/31/2024,3/27/2024,Completed,23,0.86,4,7.25,74,0,Instructor-Led,3.79,2.59,423.15,M43,3.4
+E1079,Pasadena,Shop,Manager,Technical Skills,Assigned by Registrar Desktop,OpenSesame,Traliant (Harassment Prevention),12/26/2024,1/8/2025,1/7/2025,Completed,12,0.97,60,65,70,0,Hybrid,5.45,6.93,361.97,M39,3.8
+E1080,Denver,Office,Manager,Safety Training,Prescriptive Rule,Ninjio,Ally Safety (Safety),3/12/2024,5/26/2024,5/16/2024,Completed,65,0.88,45,50,55,0,Online,2.19,1.51,287.91,M24,3.2
+E1081,Las Vegas,Shop,IC,Delegation,Assigned by Self,Ninjio,Skillsoft,8/24/2024,9/30/2024,9/28/2024,Completed,35,0.98,20,22,72,0,Hybrid,4.89,5.71,134.07,M10,2.4
+E1082,Boise,Shop,Manager,Leadership Essentials,Prescriptive Rule,ACCO,ACCO Training,8/13/2024,9/15/2024,8/22/2024,Completed,9,1,40,45,84,0,Online,0.36,2.43,325.44,M46,5
+E1083,Boise,Office,IC,Harassment Prevention,Assigned by Registrar Desktop,Ninjio,Traliant (Harassment Prevention),1/2/2025,1/21/2025,,Overdue,,0,30,,,0,Online,8.13,0,495.61,M33,
+E1084,Pasadena,Field,Manager,Leadership Essentials,Assigned by Self,Ninjio,LinkedIn Learning,3/21/2024,4/16/2024,,Overdue,,0,40,,,1,Online,2.24,0,316.85,M35,
+E1085,Las Vegas,Office,IC,Customer Service,Assigned by Registrar Desktop,ACCO,Go1,1/3/2024,2/1/2024,1/21/2024,Completed,18,0.82,35,40,90,0,Hybrid,5.41,5,214.52,M20,1.7
+E1086,San Leandro,Shop,Manager,Harassment Prevention,Assigned by Self,ACCO,Traliant (Harassment Prevention),11/15/2024,1/11/2025,12/7/2024,Completed,22,0.98,30,35,55,0,Hybrid,1.96,3.69,88.86,M27,1.4
+E1087,San Leandro,Office,Manager,Cyber Security,Assigned by Manager,Ninjio,Ninjio (Cyber Security),11/14/2024,12/15/2024,12/8/2024,Completed,24,0.99,4,7.25,93,0,Instructor-Led,9.88,9.53,321.73,M35,1.1
+E1088,Boise,Office,Manager,Customer Service,Prescriptive Rule,ACCO,ACCO Training,8/7/2024,9/8/2024,,Completed,,1,35,,,0,Instructor-Led,4.57,0,133.21,M25,5
+E1089,Boise,Office,Manager,Customer Service,Prescriptive Rule,OpenSesame,Skillsoft,7/19/2024,9/6/2024,,In Progress,,0,35,,,0,Hybrid,5.79,0,177.4,M7,
+E1090,Pasadena,Shop,Manager,Customer Service,Assigned by Manager,OpenSesame,Udemy,3/10/2024,4/9/2024,,Overdue,,0,35,,,1,Instructor-Led,1.85,0,247.63,M40,
+E1091,Seattle,Office,IC,Customer Service,Assigned by Registrar Desktop,ACCO,ACCO Training,2/9/2024,3/13/2024,3/13/2024,Completed,33,1,35,40,77,0,Instructor-Led,0.96,9.98,227.2,M10,5
+E1092,Boise,Shop,IC,Harassment Prevention,Assigned by Registrar Desktop,Ninjio,Traliant (Harassment Prevention),7/29/2024,9/29/2024,8/24/2024,Completed,26,0.87,30,35,72,0,Hybrid,0.84,3.32,203.38,M7,2.1
+E1093,Pasadena,Office,IC,Cyber Security,Assigned by Self,ACCO,Ninjio (Cyber Security),5/31/2024,8/28/2024,8/16/2024,Completed,77,0.72,4,7.25,94,0,Hybrid,5.86,1.77,397.82,M1,1.2
+E1094,Denver,Office,IC,Leadership Essentials,Assigned by Self,OpenSesame,Infosec Institute,1/25/2024,3/28/2024,,In Progress,,0,40,,,0,Hybrid,0.29,0,448.24,M43,
+E1095,San Leandro,Office,IC,Leadership Essentials,Assigned by Self,Ninjio,Skillsoft,12/11/2024,12/19/2024,12/14/2024,Completed,3,0.87,40,45,78,0,Instructor-Led,4.61,3.89,210.43,M16,1.8
+E1096,Las Vegas,Office,Manager,Safety Training,Assigned by Manager,ACCO,Ally Safety (Safety),8/21/2024,9/20/2024,9/19/2024,Completed,29,0.72,45,50,58,0,Hybrid,6.85,1.54,100.06,M15,3.1
+E1097,Boise,Office,Manager,Leadership Essentials,Assigned by Manager,Ninjio,Ninjio (Cyber Security),3/7/2024,4/30/2024,,In Progress,,0,40,,,0,Hybrid,8.13,0,150.29,M43,
+E1098,Reno,Office,IC,Harassment Prevention,Assigned by Registrar Desktop,ACCO,Traliant (Harassment Prevention),12/29/2024,1/15/2025,12/29/2024,Completed,0,0.81,30,35,80,0,Instructor-Led,9.89,7.64,225.82,M49,4.7
+E1099,Seattle,Shop,Manager,Safety Training,Assigned by Self,ACCO,Ally Safety (Safety),10/7/2024,12/30/2024,,In Progress,,0,45,,,0,Instructor-Led,4.66,0,413.81,M29,
+E1100,Las Vegas,Office,Manager,Smart Sheet Basics,Assigned by Manager,Ninjio,LinkedIn Learning,1/25/2024,2/27/2024,2/16/2024,Completed,22,0.99,25,30,52,0,Instructor-Led,1.37,3.83,223.34,M39,1.7
+E1101,Las Vegas,Office,Manager,Smart Sheet Basics,Assigned by Manager,OpenSesame,Lynda.com,4/14/2024,6/29/2024,4/22/2024,Completed,8,0.98,25,30,98,0,Online,6.86,1.34,99.66,M40,3.4
+E1102,Boise,Shop,IC,Safety Training,Assigned by Registrar Desktop,ACCO,Ally Safety (Safety),3/8/2024,3/20/2024,3/11/2024,Completed,3,0.98,45,50,100,0,Online,9.06,3.31,499.22,M6,1.1
+E1103,Las Vegas,Shop,Manager,Cyber Security,Assigned by Registrar Desktop,OpenSesame,Ninjio (Cyber Security),6/4/2024,8/27/2024,6/9/2024,Completed,5,0.75,4,7.25,71,0,Instructor-Led,3.88,5,116.91,M26,3
+E1104,Seattle,Office,Manager,Leadership Essentials,Prescriptive Rule,OpenSesame,Udemy,5/21/2024,5/28/2024,5/28/2024,Completed,7,0.82,40,45,62,0,Online,4.61,7.92,478.11,M24,4
+E1105,Seattle,Office,IC,Safety Training,Assigned by Manager,OpenSesame,Ally Safety (Safety),6/22/2024,9/7/2024,7/3/2024,Completed,11,0.96,45,50,77,0,Hybrid,6.55,1.87,70.78,M7,1.7
+E1106,Seattle,Office,IC,Customer Service,Assigned by Manager,ACCO,BizLibrary,2/19/2024,3/19/2024,3/1/2024,Completed,11,0.85,35,40,54,0,Instructor-Led,5.05,4.63,209.86,M22,1.9
+E1107,Pasadena,Office,Manager,Delegation,Assigned by Self,ACCO,ACCO BIM,6/17/2024,9/13/2024,7/31/2024,Completed,44,0.91,20,22,96,0,Instructor-Led,1.01,8.41,369.31,M25,2
+E1108,Las Vegas,Office,Manager,Leadership Essentials,Assigned by Registrar Desktop,Ninjio,LinkedIn Learning,4/8/2024,6/19/2024,5/10/2024,Completed,32,0.96,40,45,87,0,Hybrid,2.81,6.09,231.57,M50,5
+E1109,Boise,Field,Manager,Delegation,Assigned by Self,ACCO,LinkedIn Learning,10/15/2024,10/29/2024,10/15/2024,Completed,0,0.98,20,22,86,0,Instructor-Led,6.43,3.01,452.85,M46,3.4
+E1110,Pasadena,Office,Manager,Leadership Essentials,Assigned by Manager,OpenSesame,Lynda.com,10/11/2024,11/19/2024,10/19/2024,Completed,8,0.83,40,45,96,0,Instructor-Led,9.55,8.42,73.63,M26,3
+E1111,Pasadena,Office,IC,Technical Skills,Assigned by Self,OpenSesame,Jeff Havens (Safety),7/29/2024,10/2/2024,7/31/2024,Completed,2,0.91,60,65,96,0,Hybrid,3.84,6.87,240.24,M5,3.5
+E1112,Boise,Office,Manager,Delegation,Assigned by Self,ACCO,Ninjio (Cyber Security),8/29/2024,10/18/2024,9/8/2024,Completed,10,0.79,20,22,90,0,Hybrid,2.99,3.16,116.13,M18,2.8
+E1113,Denver,Office,Manager,Leadership Essentials,Prescriptive Rule,Ninjio,Ninjio (Cyber Security),5/15/2024,7/29/2024,6/10/2024,Completed,26,0.83,40,45,57,0,Online,1.43,7.91,212.46,M26,3.3
+E1114,Boise,Shop,IC,Smart Sheet Basics,Assigned by Manager,Ninjio,Udemy,2/11/2024,2/22/2024,2/21/2024,Completed,10,0.99,25,30,64,0,Instructor-Led,9.1,2.78,343.68,M5,3.8
+E1115,Reno,Office,Manager,Technical Skills,Assigned by Self,Ninjio,Jeff Havens (Safety),3/15/2024,5/29/2024,4/10/2024,Completed,26,0.73,60,65,51,0,Online,7.46,7.7,81.56,M15,4.6
+E1116,Seattle,Office,Manager,Customer Service,Prescriptive Rule,ACCO,ACCO Training,1/24/2024,4/7/2024,3/24/2024,Completed,60,1,35,40,84,0,Hybrid,4.72,8.08,346.78,M49,5
+E1117,Reno,Field,IC,Harassment Prevention,Prescriptive Rule,OpenSesame,Traliant (Harassment Prevention),1/28/2024,3/16/2024,,In Progress,,0,30,,,0,Hybrid,4.54,0,352.6,M33,
+E1118,Reno,Shop,Manager,Cyber Security,Prescriptive Rule,Ninjio,Ninjio (Cyber Security),8/16/2024,9/27/2024,,Overdue,,0,4,,,2,Online,6.31,0,361.01,M25,
+E1119,San Leandro,Office,Manager,Smart Sheet Basics,Assigned by Self,OpenSesame,Jeff Havens (Safety),10/1/2024,10/15/2024,10/11/2024,Completed,10,0.88,25,30,59,0,Online,6.2,2.77,110.82,M9,1.2
+E1120,Boise,Field,Manager,Harassment Prevention,Assigned by Self,OpenSesame,Traliant (Harassment Prevention),1/1/2025,3/5/2025,1/21/2025,Completed,20,0.77,30,35,50,0,Hybrid,7.83,7.67,371.54,M7,1.4
+E1121,Seattle,Office,IC,Safety Training,Assigned by Manager,ACCO,Ally Safety (Safety),5/28/2024,8/22/2024,8/4/2024,Completed,68,0.98,45,50,84,0,Instructor-Led,5.14,6.67,357.5,M8,1.6
+E1122,Seattle,Office,Manager,Technical Skills,Assigned by Registrar Desktop,Ninjio,LinkedIn Learning,11/22/2024,1/24/2025,1/4/2025,Completed,43,0.8,60,65,82,0,Online,5.84,8.16,453.85,M49,2.6
+E1123,Denver,Office,Manager,Cyber Security,Assigned by Self,OpenSesame,Ninjio (Cyber Security),5/11/2024,6/8/2024,5/26/2024,Completed,15,0.83,4,7.25,63,0,Online,3.06,4.18,316.07,M26,2.3
+E1124,Las Vegas,Shop,Manager,Customer Service,Assigned by Self,Ninjio,Udemy,9/3/2024,11/26/2024,,Overdue,,0,35,,,0,Hybrid,3,0,229.41,M6,
+E1125,Las Vegas,Office,IC,Harassment Prevention,Assigned by Manager,OpenSesame,Traliant (Harassment Prevention),12/2/2024,1/25/2025,12/14/2024,Completed,12,0.95,30,35,86,0,Hybrid,0.48,3.75,146.34,M49,2.7
+E1126,Boise,Office,Manager,Technical Skills,Assigned by Self,ACCO,Coursera,9/10/2024,10/3/2024,9/23/2024,Completed,13,0.93,60,65,55,0,Online,5.65,4.4,289.15,M17,4.6
+E1127,Boise,Shop,IC,Safety Training,Prescriptive Rule,Ninjio,Ally Safety (Safety),4/11/2024,5/2/2024,4/20/2024,Completed,9,0.9,45,50,99,0,Hybrid,1.44,8.59,389.09,M19,1.8
+E1128,San Leandro,Office,IC,Cyber Security,Assigned by Registrar Desktop,OpenSesame,Ninjio (Cyber Security),6/17/2024,6/26/2024,6/18/2024,Completed,1,0.78,4,7.25,55,0,Instructor-Led,1.41,4.04,57.51,M41,2.5
+E1129,Pasadena,Office,Manager,Customer Service,Assigned by Self,Ninjio,BizLibrary,3/22/2024,4/11/2024,3/24/2024,Completed,2,0.94,35,40,61,0,Hybrid,9.18,8.91,110.71,M17,1.3
+E1130,Denver,Office,Manager,Technical Skills,Assigned by Self,OpenSesame,BizLibrary,6/19/2024,8/27/2024,7/5/2024,Completed,16,0.86,60,65,93,0,Instructor-Led,8.29,3.33,330.97,M15,4.7
+E1131,Denver,Office,IC,Cyber Security,Assigned by Manager,ACCO,Ninjio (Cyber Security),8/19/2024,9/28/2024,9/15/2024,Completed,27,0.81,4,7.25,73,0,Instructor-Led,8.7,8.68,141.91,M19,2.6
+E1132,Pasadena,Office,Manager,Cyber Security,Assigned by Manager,Ninjio,Ninjio (Cyber Security),4/28/2024,6/6/2024,,In Progress,,0,4,,,0,Instructor-Led,8.19,0,231.65,M34,
+E1133,Seattle,Field,Manager,Safety Training,Assigned by Manager,ACCO,Ally Safety (Safety),4/9/2024,5/6/2024,4/11/2024,Completed,2,0.86,45,50,53,0,Hybrid,5.74,2.75,399.77,M34,3.8
+E1134,Seattle,Shop,IC,Smart Sheet Basics,Assigned by Manager,ACCO,Ally Safety (Safety),4/13/2024,4/27/2024,4/24/2024,Completed,11,0.96,25,30,76,0,Hybrid,6.44,7.86,185.53,M40,1.8
+E1135,Las Vegas,Office,IC,Technical Skills,Assigned by Self,Ninjio,Infosec Institute,1/23/2024,3/16/2024,1/26/2024,Completed,3,0.88,60,65,70,0,Instructor-Led,8.68,5.51,381.32,M16,4.2
+E1136,Pasadena,Shop,IC,Customer Service,Assigned by Manager,Ninjio,Jeff Havens (Safety),1/27/2024,2/16/2024,2/4/2024,Completed,8,0.76,35,40,93,0,Online,8.14,5.74,243.83,M16,2.7
+E1137,Boise,Field,Manager,Smart Sheet Basics,Assigned by Self,ACCO,Jeff Havens (Safety),8/20/2024,9/14/2024,9/12/2024,Completed,23,0.84,25,30,85,0,Instructor-Led,6.78,6.48,184.67,M40,1
+E1138,Pasadena,Office,Manager,Delegation,Assigned by Manager,ACCO,Traliant (Harassment Prevention),7/14/2024,9/6/2024,7/22/2024,Completed,8,0.96,20,22,83,0,Hybrid,8.85,9.39,138.16,M18,4
+E1139,Pasadena,Office,Manager,Delegation,Assigned by Manager,OpenSesame,Ninjio (Cyber Security),8/14/2024,10/1/2024,8/30/2024,Completed,16,0.74,20,22,91,0,Online,6.21,5.92,405.63,M25,1.5
+E1140,Denver,Field,Manager,Customer Service,Assigned by Registrar Desktop,OpenSesame,Skillsoft,4/24/2024,6/17/2024,5/10/2024,Completed,16,0.79,35,40,97,0,Hybrid,3.45,8.04,483.43,M45,3.9
+E1141,Boise,Shop,Manager,Delegation,Assigned by Self,OpenSesame,BizLibrary,6/29/2024,7/28/2024,,In Progress,,0,20,,,0,Hybrid,8.66,0,194.41,M2,
+E1142,Seattle,Shop,IC,Customer Service,Prescriptive Rule,ACCO,LinkedIn Learning,6/18/2024,8/25/2024,7/28/2024,Completed,40,0.97,35,40,76,0,Instructor-Led,5.06,1.12,468.04,M24,2.1
+E1143,Boise,Office,IC,Cyber Security,Assigned by Self,ACCO,Ninjio (Cyber Security),11/23/2024,2/11/2025,12/9/2024,Completed,16,0.87,4,7.25,90,0,Instructor-Led,8.73,5.93,491.6,M36,3
+E1144,Reno,Office,IC,Technical Skills,Assigned by Manager,Ninjio,Lynda.com,9/20/2024,12/15/2024,10/9/2024,Completed,19,0.95,60,65,84,0,Hybrid,1.46,3.45,262.7,M38,4.4
+E1145,Seattle,Field,Manager,Smart Sheet Basics,Assigned by Self,ACCO,Ally Safety (Safety),8/31/2024,11/21/2024,,Overdue,,0,25,,,1,Online,2.1,0,369.44,M5,
+E1146,Pasadena,Office,IC,Harassment Prevention,Assigned by Manager,Ninjio,Traliant (Harassment Prevention),8/5/2024,8/31/2024,8/21/2024,Completed,16,0.92,30,35,52,0,Instructor-Led,4.81,9.4,72.12,M45,1.4
+E1147,Las Vegas,Field,Manager,Harassment Prevention,Assigned by Registrar Desktop,ACCO,Traliant (Harassment Prevention),1/2/2024,3/11/2024,,In Progress,,0,30,,,0,Hybrid,1.02,0,268.82,M23,
+E1148,Reno,Field,Manager,Delegation,Assigned by Self,Ninjio,Lynda.com,1/31/2024,4/27/2024,,Overdue,,0,20,,,1,Instructor-Led,3.4,0,255.83,M7,
+E1149,Pasadena,Field,Manager,Smart Sheet Basics,Assigned by Self,ACCO,Ally Safety (Safety),2/23/2024,5/21/2024,3/8/2024,Completed,14,0.94,25,30,81,0,Online,7.31,9.06,372.5,M16,2.3
